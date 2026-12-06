@@ -37,7 +37,9 @@ if (petroleum.hasReportedProblem()) {
 
 ## Language Documentation
 
-For documentation on Petroleum, please consult these pages:
+For an introduction to Petroleum, please watch the [showcase video](https://youtu.be/8zT-biELbl8).
+
+For detailed documentation, please consult these pages:
 
 * [Data Types and Syntax](languageDocumentation/typesAndSyntax.md)
 * [Workers and Phases](languageDocumentation/workersAndPhases.md)
